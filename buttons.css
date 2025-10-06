@@ -1,0 +1,51 @@
+.subscribe-button{
+    background-color: #e61919;
+    color: white;
+    cursor: pointer;
+    border: none;
+    border-radius: 3px;
+    margin: 0 10px 0   10px;
+    padding: 15px 30px 15px;
+    transition: opacity 0.15s,background-color 2s;
+}
+.subscribe-button:hover{
+    opacity: 0.6;
+}
+.subscribe-button:active{
+    opacity: 0.3;
+}
+
+.join-button{
+    background-color: white;
+    color: #2b6dc1;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #2b6dc1;
+   padding: 15px 20px 15px 20px;
+    margin: 0 10px  0 10px ;
+    border-radius: 3px;
+    cursor: pointer;
+transition: background-color 1s,color 1s;
+}
+.join-button:hover{
+    background-color: #2976d6;
+    color: white;
+}
+.join-button:active{
+opacity: 0.5;
+}
+.tweet-button{
+    background-color: #5297ef;
+    color: white;
+    border: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 25px;
+    padding: 15px 20px 15px 20px;
+    margin: 0 10px 0 10px;
+    transition: box-shadow 0.16s;
+}
+.tweet-button:hover{
+box-shadow: 5px 5px 6px rgba(0,0,0,0.4);
+}
